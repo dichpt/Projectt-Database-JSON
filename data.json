@@ -1,0 +1,802 @@
+[
+  {
+    "nama": "Andi Prasetyo",
+    "nim": "22011001",
+    "jurusan": "Teknik Informatika",
+    "angkatan": "2018",
+    "yudisium": "12-08-2022",
+    "wisuda": "15-10-2022",
+    "periode": "145",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Davin Ichwan Pratama",
+    "nim": "22011002",
+    "jurusan": "Teknik Informatika",
+    "angkatan": "2027",
+    "yudisium": "20-12-2030",
+    "wisuda": "10-04-2031",
+    "periode": "146",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Citra Dewi",
+    "nim": "22011003",
+    "jurusan": "Teknik Informatika",
+    "angkatan": "2019",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Doni Wijaya",
+    "nim": "22011004",
+    "jurusan": "Teknik Informatika",
+    "angkatan": "2019",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Eka Pramudita",
+    "nim": "22011005",
+    "jurusan": "Teknik Informatika",
+    "angkatan": "2018",
+    "yudisium": "11-06-2022",
+    "wisuda": "01-09-2022",
+    "periode": "144",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Fajar Gunawan",
+    "nim": "22011006",
+    "jurusan": "Teknik Informatika",
+    "angkatan": "2019",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Gita Rahma",
+    "nim": "22011007",
+    "jurusan": "Teknik Informatika",
+    "angkatan": "2018",
+    "yudisium": "05-05-2022",
+    "wisuda": "02-08-2022",
+    "periode": "143",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Hendra Kurniawan",
+    "nim": "22011008",
+    "jurusan": "Teknik Informatika",
+    "angkatan": "2019",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Heri santoso",
+    "nim": "22011009",
+    "jurusan": "Teknik Informatika",
+    "angkatan": "2018",
+    "yudisium": "09-04-2022",
+    "wisuda": "20-07-2022",
+    "periode": "142",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Daffa Putra",
+    "nim": "22011010",
+    "jurusan": "Teknik Informatika",
+    "angkatan": "2019",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Kurnia Sari",
+    "nim": "22021001",
+    "jurusan": "Sistem Informasi",
+    "angkatan": "2018",
+    "yudisium": "12-08-2022",
+    "wisuda": "15-10-2022",
+    "periode": "145",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Lukman Hakim",
+    "nim": "22021002",
+    "jurusan": "Sistem Informasi",
+    "angkatan": "2018",
+    "yudisium": "20-07-2022",
+    "wisuda": "10-11-2022",
+    "periode": "146",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Mega Lestari",
+    "nim": "22021003",
+    "jurusan": "Sistem Informasi",
+    "angkatan": "2019",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Nur Hidayat",
+    "nim": "22021004",
+    "jurusan": "Sistem Informasi",
+    "angkatan": "2018",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Olivia Putri",
+    "nim": "22021005",
+    "jurusan": "Sistem Informasi",
+    "angkatan": "2018",
+    "yudisium": "11-06-2022",
+    "wisuda": "01-09-2022",
+    "periode": "144",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Prasetyo Wibowo",
+    "nim": "22021006",
+    "jurusan": "Sistem Informasi",
+    "angkatan": "2019",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Malvin Favian Reiha",
+    "nim": "22021007",
+    "jurusan": "Sistem Informasi",
+    "angkatan": "2018",
+    "yudisium": "05-05-2022",
+    "wisuda": "02-08-2022",
+    "periode": "143",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Rangga Saputra",
+    "nim": "22021008",
+    "jurusan": "Sistem Informasi",
+    "angkatan": "2019",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Sinta Maharani",
+    "nim": "22021009",
+    "jurusan": "Sistem Informasi",
+    "angkatan": "2018",
+    "yudisium": "09-04-2022",
+    "wisuda": "20-07-2022",
+    "periode": "142",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Teguh Firmansyah",
+    "nim": "22021010",
+    "jurusan": "Sistem Informasi",
+    "angkatan": "2019",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Agus Santoso",
+    "nim": "22031001",
+    "jurusan": "Ilmu Ekonomi",
+    "angkatan": "2017",
+    "yudisium": "11-01-2021",
+    "wisuda": "20-03-2021",
+    "periode": "134",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Maya Putri",
+    "nim": "22031002",
+    "jurusan": "Ilmu Ekonomi",
+    "angkatan": "2022",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Bima Hermawan",
+    "nim": "22031003",
+    "jurusan": "Ilmu Ekonomi",
+    "angkatan": "2019",
+    "yudisium": "02-06-2023",
+    "wisuda": "10-07-2023",
+    "periode": "141",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Cindy Maharani",
+    "nim": "22031004",
+    "jurusan": "Ilmu Ekonomi",
+    "angkatan": "2020",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Dedi Prasetyo",
+    "nim": "22031005",
+    "jurusan": "Ilmu Ekonomi",
+    "angkatan": "2018",
+    "yudisium": "15-05-2022",
+    "wisuda": "30-06-2022",
+    "periode": "139",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Erna Susanti",
+    "nim": "22031006",
+    "jurusan": "Ilmu Ekonomi",
+    "angkatan": "2019",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Ferdy Kurnia",
+    "nim": "22031007",
+    "jurusan": "Ilmu Ekonomi",
+    "angkatan": "2018",
+    "yudisium": "08-09-2021",
+    "wisuda": "25-10-2021",
+    "periode": "137",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Gina Rosalia",
+    "nim": "22031008",
+    "jurusan": "Ilmu Ekonomi",
+    "angkatan": "2021",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Harianto",
+    "nim": "22031009",
+    "jurusan": "Ilmu Ekonomi",
+    "angkatan": "2020",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Intan Permata",
+    "nim": "22031010",
+    "jurusan": "Ilmu Ekonomi",
+    "angkatan": "2017",
+    "yudisium": "30-03-2021",
+    "wisuda": "28-05-2021",
+    "periode": "135",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Dimas Ardiansyah",
+    "nim": "22041001",
+    "jurusan": "Manajemen",
+    "angkatan": "2019",
+    "yudisium": "05-06-2023",
+    "wisuda": "18-07-2023",
+    "periode": "141",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Anisa Rahmawati",
+    "nim": "22041002",
+    "jurusan": "Manajemen",
+    "angkatan": "2020",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Bambang Supriadi",
+    "nim": "22041003",
+    "jurusan": "Manajemen",
+    "angkatan": "2018",
+    "yudisium": "10-05-2022",
+    "wisuda": "20-06-2022",
+    "periode": "139",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Cahaya Dewi",
+    "nim": "22041004",
+    "jurusan": "Manajemen",
+    "angkatan": "2019",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Deddy Kurniawan",
+    "nim": "22041005",
+    "jurusan": "Manajemen",
+    "angkatan": "2021",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Evi Lestari",
+    "nim": "22041006",
+    "jurusan": "Manajemen",
+    "angkatan": "2018",
+    "yudisium": "12-09-2021",
+    "wisuda": "01-12-2021",
+    "periode": "137",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Ferry Kurnia",
+    "nim": "22041007",
+    "jurusan": "Manajemen",
+    "angkatan": "2020",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Gelar Pratama",
+    "nim": "22041008",
+    "jurusan": "Manajemen",
+    "angkatan": "2019",
+    "yudisium": "02-07-2023",
+    "wisuda": "15-08-2023",
+    "periode": "142",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Hesti Marlina",
+    "nim": "22041009",
+    "jurusan": "Manajemen",
+    "angkatan": "2022",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Iqbal Ramadhan",
+    "nim": "22041010",
+    "jurusan": "Manajemen",
+    "angkatan": "2021",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Fitri Handayani",
+    "nim": "22051001",
+    "jurusan": "Hukum",
+    "angkatan": "2019",
+    "yudisium": "22-08-2022",
+    "wisuda": "10-10-2022",
+    "periode": "144",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Galuh Prianto",
+    "nim": "22051002",
+    "jurusan": "Hukum",
+    "angkatan": "2018",
+    "yudisium": "05-05-2022",
+    "wisuda": "02-08-2022",
+    "periode": "143",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Hana Sari",
+    "nim": "22051003",
+    "jurusan": "Hukum",
+    "angkatan": "2020",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Irfan Maulana",
+    "nim": "22051004",
+    "jurusan": "Hukum",
+    "angkatan": "2019",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Jamaluddin",
+    "nim": "22051005",
+    "jurusan": "Hukum",
+    "angkatan": "2017",
+    "yudisium": "30-03-2021",
+    "wisuda": "28-05-2021",
+    "periode": "135",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Kiki Amelia",
+    "nim": "22051006",
+    "jurusan": "Hukum",
+    "angkatan": "2021",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Lucky Prasetyo",
+    "nim": "22051007",
+    "jurusan": "Hukum",
+    "angkatan": "2018",
+    "yudisium": "18-09-2021",
+    "wisuda": "01-12-2021",
+    "periode": "137",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Maya Suciani",
+    "nim": "22051008",
+    "jurusan": "Hukum",
+    "angkatan": "2022",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Nando Septian",
+    "nim": "22051009",
+    "jurusan": "Hukum",
+    "angkatan": "2019",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Okti Wulandari",
+    "nim": "22051010",
+    "jurusan": "Hukum",
+    "angkatan": "2018",
+    "yudisium": "10-06-2022",
+    "wisuda": "22-07-2022",
+    "periode": "140",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Putri Amelia",
+    "nim": "22061001",
+    "jurusan": "Kedokteran",
+    "angkatan": "2016",
+    "yudisium": "09-04-2020",
+    "wisuda": "12-07-2020",
+    "periode": "134",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Qori Amalia",
+    "nim": "22061002",
+    "jurusan": "Kedokteran",
+    "angkatan": "2017",
+    "yudisium": "22-08-2020",
+    "wisuda": "10-11-2020",
+    "periode": "134",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Rizky Darmawan",
+    "nim": "22061003",
+    "jurusan": "Kedokteran",
+    "angkatan": "2018",
+    "yudisium": "11-06-2021",
+    "wisuda": "14-10-2021",
+    "periode": "136",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Sari Dewi",
+    "nim": "22061004",
+    "jurusan": "Kedokteran",
+    "angkatan": "2019",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Teguh Pranoto",
+    "nim": "22061005",
+    "jurusan": "Kedokteran",
+    "angkatan": "2016",
+    "yudisium": "22-05-2020",
+    "wisuda": "15-08-2020",
+    "periode": "133",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Umi Kalsum",
+    "nim": "22061006",
+    "jurusan": "Kedokteran",
+    "angkatan": "2020",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Vito Handoko",
+    "nim": "22061007",
+    "jurusan": "Kedokteran",
+    "angkatan": "2019",
+    "yudisium": "05-05-2021",
+    "wisuda": "02-08-2021",
+    "periode": "137",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Wulan Sari",
+    "nim": "22061008",
+    "jurusan": "Kedokteran",
+    "angkatan": "2021",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Xavier Pratama",
+    "nim": "22061009",
+    "jurusan": "Kedokteran",
+    "angkatan": "2018",
+    "yudisium": "30-06-2021",
+    "wisuda": "10-09-2021",
+    "periode": "136",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Yuni Kartika",
+    "nim": "22061010",
+    "jurusan": "Kedokteran",
+    "angkatan": "2022",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Agus Pranoto",
+    "nim": "22071001",
+    "jurusan": "Psikologi",
+    "angkatan": "2018",
+    "yudisium": "22-11-2022",
+    "wisuda": "15-12-2022",
+    "periode": "140",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Bella Novita",
+    "nim": "22071002",
+    "jurusan": "Psikologi",
+    "angkatan": "2022",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Cahyo Hadi",
+    "nim": "22071003",
+    "jurusan": "Psikologi",
+    "angkatan": "2019",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Dewi Anggraini",
+    "nim": "22071004",
+    "jurusan": "Psikologi",
+    "angkatan": "2020",
+    "yudisium": "07-07-2023",
+    "wisuda": "20-08-2023",
+    "periode": "141",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Eko Prasetya",
+    "nim": "22071005",
+    "jurusan": "Psikologi",
+    "angkatan": "2018",
+    "yudisium": "15-07-2022",
+    "wisuda": "18-09-2022",
+    "periode": "143",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Fina Marlina",
+    "nim": "22071006",
+    "jurusan": "Psikologi",
+    "angkatan": "2019",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Gandi Prakoso",
+    "nim": "22071007",
+    "jurusan": "Psikologi",
+    "angkatan": "2021",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Hesti Nuraini",
+    "nim": "22071008",
+    "jurusan": "Psikologi",
+    "angkatan": "2017",
+    "yudisium": "05-05-2021",
+    "wisuda": "02-08-2021",
+    "periode": "137",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Irfan Kurnia",
+    "nim": "22071009",
+    "jurusan": "Psikologi",
+    "angkatan": "2022",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Jenny Kartika",
+    "nim": "22071010",
+    "jurusan": "Psikologi",
+    "angkatan": "2020",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Kiki Ambar",
+    "nim": "22081001",
+    "jurusan": "Teknik Sipil",
+    "angkatan": "2017",
+    "yudisium": "17-06-2021",
+    "wisuda": "30-07-2021",
+    "periode": "135",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Lukman Siregar",
+    "nim": "22081002",
+    "jurusan": "Teknik Sipil",
+    "angkatan": "2021",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Maya Putri",
+    "nim": "22081003",
+    "jurusan": "Teknik Sipil",
+    "angkatan": "2019",
+    "yudisium": "10-07-2023",
+    "wisuda": "12-08-2023",
+    "periode": "142",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Nanda Pratama",
+    "nim": "22081004",
+    "jurusan": "Teknik Sipil",
+    "angkatan": "2020",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Oka Firmansyah",
+    "nim": "22081005",
+    "jurusan": "Teknik Sipil",
+    "angkatan": "2018",
+    "yudisium": "12-06-2022",
+    "wisuda": "20-07-2022",
+    "periode": "141",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Putri Ramadhani",
+    "nim": "22081006",
+    "jurusan": "Teknik Sipil",
+    "angkatan": "2019",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Cuti"
+  },
+  {
+    "nama": "Qomarudin",
+    "nim": "22081007",
+    "jurusan": "Teknik Sipil",
+    "angkatan": "2022",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Rika Salsabila",
+    "nim": "22081008",
+    "jurusan": "Teknik Sipil",
+    "angkatan": "2018",
+    "yudisium": "08-09-2021",
+    "wisuda": "01-12-2021",
+    "periode": "137",
+    "status": "Lulus"
+  },
+  {
+    "nama": "Satria Nugroho",
+    "nim": "22081009",
+    "jurusan": "Teknik Sipil",
+    "angkatan": "2020",
+    "yudisium": "-",
+    "wisuda": "-",
+    "periode": "-",
+    "status": "Aktif"
+  },
+  {
+    "nama": "Tia Kurnia",
+    "nim": "22081010",
+    "jurusan": "Teknik Sipil",
+    "angkatan": "2019",
+    "yudisium": "03-07-2023",
+    "wisuda": "18-07-2023",
+    "periode": "141",
+    "status": "Lulus"
+  }
+]

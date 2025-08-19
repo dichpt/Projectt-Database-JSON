@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daftar Mahasiswa</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        background: #f5f5f5;
+      }
+      .card {
+        margin-top: 30px;
+        border-radius: 10px;
+      }
+      h2 {
+        font-weight: bold;
+        border-left: 5px solid #fbb03b;
+        padding-left: 10px;
+      }
+      table th,
+      table td {
+        vertical-align: middle;
+        text-align: center;
+      }
+      .filter-row {
+        margin-bottom: 15px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h2 class="mt-4">DAFTAR MAHASISWA</h2>
+      <div class="card shadow-sm">
+        <div class="card-body">
+          <div class="row filter-row">
+            <div class="col-md-3">
+              <label class="fw-bold">Program Studi</label>
+              <select id="filterJurusan" class="form-select">
+                <option value="">Semua</option>
+              </select>
+            </div>
+            <div class="col-md-3 ms-auto">
+              <label class="fw-bold">Search</label>
+              <input
+                type="text"
+                id="searchBox"
+                class="form-control"
+                placeholder="Cari mahasiswa..."
+              />
+            </div>
+          </div>
+          <table class="table table-bordered table-striped" id="mahasiswaTable">
+            <thead class="table-light">
+              <tr>
+                <th>No</th>
+                <th>Nama Mahasiswa</th>
+                <th>NIM</th>
+                <th>Angkatan</th>
+                <th>Tanggal Yudisium</th>
+                <th>Tanggal Wisuda</th>
+                <th>Periode Wisuda</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+          </table>
+          <nav>
+            <ul class="pagination justify-content-center" id="pagination"></ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
